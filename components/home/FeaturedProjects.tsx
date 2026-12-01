@@ -9,8 +9,7 @@ export default function FeaturedProjects() {
       </h2>
 
       <p className="text-lg text-white m-0 mt-3">
-        Here are some of the selected projects that showcase my passion for
-        front-end development.
+        Here are some of the selected projects that showcase my experience.
       </p>
 
       <div className="mt-10 flex flex-col gap-8">
@@ -39,6 +38,15 @@ export default function FeaturedProjects() {
                 <p className="text-white font-medium">Role</p>
                 <p className="text-off-white font-medium">
                   {project.projectInfo.role}
+                </p>
+              </div>
+
+              <Separator my="16px" />
+
+              <div className="flex justify-between items-center">
+                <p className="text-white font-medium">Technologies</p>
+                <p className="text-off-white font-medium">
+                  {project.projectInfo.technologies.join(", ")}
                 </p>
               </div>
 

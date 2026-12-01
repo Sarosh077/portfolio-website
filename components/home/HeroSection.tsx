@@ -1,3 +1,5 @@
+"use client";
+
 import AppButton from "../common/AppButton";
 import { GoDotFill } from "react-icons/go";
 import { FaLinkedinIn } from "react-icons/fa";
@@ -19,7 +21,11 @@ export default function HeroSection() {
             </p>
 
             <div className="flex items-center gap-4 mt-5">
-              <AppButton variant="primary" iconEnd={<GoDotFill size={20} />}>
+              <AppButton
+                variant="primary"
+                iconEnd={<GoDotFill size={20} />}
+                onClick={() => (window.location.href = "#contact")}
+              >
                 Contact Me
               </AppButton>
 
