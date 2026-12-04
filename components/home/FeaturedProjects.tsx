@@ -25,7 +25,7 @@ export default function FeaturedProjects() {
 
               <Separator my="16px" />
 
-              <div className="flex justify-between items-center">
+              <div className="flex justify-between items-center gap-2.5">
                 <p className="text-white font-medium">Year</p>
                 <p className="text-off-white font-medium">
                   {project.projectInfo.year}
@@ -34,7 +34,7 @@ export default function FeaturedProjects() {
 
               <Separator my="16px" />
 
-              <div className="flex justify-between items-center">
+              <div className="flex justify-between items-center gap-2.5">
                 <p className="text-white font-medium">Role</p>
                 <p className="text-off-white font-medium">
                   {project.projectInfo.role}
@@ -43,7 +43,7 @@ export default function FeaturedProjects() {
 
               <Separator my="16px" />
 
-              <div className="flex justify-between items-center">
+              <div className="flex justify-between items-center gap-2.5">
                 <p className="text-white font-medium">Technologies</p>
                 <p className="text-off-white font-medium">
                   {project.projectInfo.technologies.join(", ")}
